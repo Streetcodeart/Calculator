@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <title>Cash Machine</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="machine">
+      <button id="btn-deposit" class="mode" aria-pressed="false">
+        DEPOSIT
+      </button>
+      <button id="btn-withdraw" class="mode" aria-pressed="false">
+        WITHDRAW
+      </button>
+
+      <section class="screen" aria-live="polite">
+        <div class="row" id="row-deposit">
+          <span>DEPOSIT:</span><span id="out-deposit">£0</span>
+        </div>
+        <div class="row" id="row-withdraw">
+          <span>WITHDRAW:</span><span id="out-withdraw">£0</span>
+        </div>
+        <div class="row">
+          <span>BALANCE:</span><span id="out-balance">£240</span>
+        </div>
+        <p id="status">Choose Deposit or Withdraw.</p>
+        <ul id="log" aria-label="Recent transactions"></ul>
+      </section>
+
+      <!-- Keypad: layout matches the image -->
+      <button class="num" data-key="1">1</button>
+      <button class="num" data-key="2">2</button>
+      <button class="num" data-key="3">3</button>
+      <button class="cancel" id="btn-cancel">CANCEL</button>
+
+      <button class="num" data-key="4">4</button>
+      <button class="num" data-key="5">5</button>
+      <button class="num" data-key="6">6</button>
+      <button class="clear" id="btn-clear">CLEAR</button>
+
+      <button class="num" data-key="7">7</button>
+      <button class="num" data-key="8">8</button>
+      <button class="num" data-key="9">9</button>
+      <button class="enter" id="btn-enter">ENTER</button>
+
+      <button class="num" data-key=".">.</button>
+      <button class="num" data-key="0">0</button>
+      <button class="num" data-key="#">#</button>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
